@@ -1,0 +1,436 @@
+{
+    "contractName": "HelloWeb3",
+    "abi": [
+        {
+            "inputs": [],
+            "stateMutability": "nonpayable",
+            "type": "constructor"
+        },
+        {
+            "inputs": [],
+            "name": "sayHello",
+            "outputs": [],
+            "stateMutability": "pure",
+            "type": "function"
+        },
+        {
+            "inputs": [],
+            "name": "sayHelloChinese",
+            "outputs": [],
+            "stateMutability": "view",
+            "type": "function"
+        }
+    ],
+    "metadata": "{\"compiler\":{\"version\":\"0.8.31+commit.fd3a2265\"},\"language\":\"Solidity\",\"output\":{\"abi\":[{\"inputs\":[],\"stateMutability\":\"nonpayable\",\"type\":\"constructor\"},{\"inputs\":[],\"name\":\"sayHello\",\"outputs\":[],\"stateMutability\":\"pure\",\"type\":\"function\"},{\"inputs\":[],\"name\":\"sayHelloChinese\",\"outputs\":[],\"stateMutability\":\"view\",\"type\":\"function\"}],\"devdoc\":{\"kind\":\"dev\",\"methods\":{},\"version\":1},\"userdoc\":{\"kind\":\"user\",\"methods\":{},\"version\":1}},\"settings\":{\"compilationTarget\":{\"e:/a1/hardhat-v2-project/contracts/Lock.sol\":\"HelloWeb3\"},\"evmVersion\":\"osaka\",\"libraries\":{},\"metadata\":{\"bytecodeHash\":\"ipfs\"},\"optimizer\":{\"enabled\":true,\"runs\":200},\"remappings\":[],\"viaIR\":true},\"sources\":{\"e:/a1/hardhat-v2-project/contracts/Lock.sol\":{\"keccak256\":\"0x981d3a8a55dc83bfcaa287752e11bb8409dc3846ed1683bf2ee5b6744fb46104\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://091aff0d5ddde8ea1130471c7312ea8aff3344e47de20ca294fe15daa9739246\",\"dweb:/ipfs/QmNskKVEWgcgUwkTJYHuvbdpe4JdNCiAf8dzxrAuLmdVc6\"]},\"e:/a1/hardhat-v2-project/node_modules/hardhat/console.sol\":{\"keccak256\":\"0x7434453e6d3b7d0e5d0eb7846ffdbc27f0ccf3b163591263739b628074dc103a\",\"license\":\"MIT\",\"urls\":[\"bzz-raw://49355f780520494d1d5a0f01858385e51bb5280ce0ecfb960f16995065dca395\",\"dweb:/ipfs/QmSwJ6C5QLz6xKeQZS8wbwjU1KxRFTYfwbGmtzisd5sRW4\"]}},\"version\":1}",
+    "bytecode": "6080806040523460d357604081016001600160401b0381118282101760bf57604052600b815260208101906a68656c6c6f20776569626f60a81b825260646040518093602082019363104c13eb60e21b8552602060248401525180918160448501528484015e5f838284010152601f801991011681010301601f1981018352601f801991011682019082821060018060401b0383111760bf575f92839260405251906a636f6e736f6c652e6c6f675afa5060405161019e90816100d88239f35b634e487b7160e01b5f52604160045260245ffd5b5f80fdfe60806040526004361015610011575f80fd5b5f3560e01c8063484ee603146100855763ef5fb05b1461002f575f80fd5b34610081575f3660031901126100815761007f6040516100506040826100ce565b601881527f68656c6c6f20776562332066726f6d2066756e6374696f6e00000000000000006020820152610104565b005b5f80fd5b34610081575f3660031901126100815761007f6040516100a66040826100ce565b601681527568656c6c6f20776569626f20696e206368696e65736560501b6020820152610104565b90601f8019910116810190811067ffffffffffffffff8211176100f057604052565b634e487b7160e01b5f52604160045260245ffd5b5f809160405161015560648260208082019563104c13eb60e21b87528160248401528051918291826044860152018484015e86838284010152601f801991011681010301601f1981018352826100ce565b51906a636f6e736f6c652e6c6f675afa5056fea2646970667358221220a8205d211720969bc5aa2f911954cddbbe3ff9cdf9c483c5fb3c41faa0a110ce64736f6c634300081f0033",
+    "deployedBytecode": "60806040526004361015610011575f80fd5b5f3560e01c8063484ee603146100855763ef5fb05b1461002f575f80fd5b34610081575f3660031901126100815761007f6040516100506040826100ce565b601881527f68656c6c6f20776562332066726f6d2066756e6374696f6e00000000000000006020820152610104565b005b5f80fd5b34610081575f3660031901126100815761007f6040516100a66040826100ce565b601681527568656c6c6f20776569626f20696e206368696e65736560501b6020820152610104565b90601f8019910116810190811067ffffffffffffffff8211176100f057604052565b634e487b7160e01b5f52604160045260245ffd5b5f809160405161015560648260208082019563104c13eb60e21b87528160248401528051918291826044860152018484015e86838284010152601f801991011681010301601f1981018352826100ce565b51906a636f6e736f6c652e6c6f675afa5056fea2646970667358221220a8205d211720969bc5aa2f911954cddbbe3ff9cdf9c483c5fb3c41faa0a110ce64736f6c634300081f0033",
+    "sourceMap": "127:285:0:-:0;;;;;;;;;;-1:-1:-1;;;;;127:285:0;;;;;;;;;;;;;;;;;-1:-1:-1;;;127:285:0;;;;;6141:42:1;;127:285:0;6141:42:1;;;;;;;;127:285:0;6141:42:1;;;127:285:0;;;;;;;;;;;;;-1:-1:-1;127:285:0;;;;;;;;;;;;;;6141:42:1;;127:285:0;;6141:42:1;;;;127:285:0;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;127:285:0;;;;;358:279:1;;131:42;358:279;;;127:285:0;;;;;;;;;;;;;-1:-1:-1;127:285:0;;;;6141:42:1;-1:-1:-1;127:285:0;;;;",
+    "deployedSourceMap": "127:285:0:-:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;-1:-1:-1;;127:285:0;;;;261:39;127:285;;;;;;:::i;:::-;;;;;;;;;261:39;:::i;:::-;127:285;;;;;;;;;;;-1:-1:-1;;127:285:0;;;;366:37;127:285;;;;;;:::i;:::-;;;;-1:-1:-1;;;127:285:0;;;;366:37;:::i;127:285::-;;;;;;;;;;;;;;;;;;;;;:::o;:::-;;;;-1:-1:-1;127:285:0;;;;;-1:-1:-1;127:285:0;6070:121:1;-1:-1:-1;6070:121:1;;127:285:0;;6141:42:1;127:285:0;6141:42:1;;;;;;;;;;;;;;;127:285:0;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;6141:42:1;;127:285:0;;6141:42:1;;;;;;:::i;:::-;358:279;;131:42;358:279;;;6070:121::o",
+    "sourcePath": "e:/a1/hardhat-v2-project/contracts/Lock.sol",
+    "compiler": {
+        "name": "solc",
+        "version": "0.8.31+commit.fd3a2265"
+    },
+    "ast": {
+        "absolutePath": "e:/a1/hardhat-v2-project/contracts/Lock.sol",
+        "exportedSymbols": {
+            "HelloWeb3": [
+                33
+            ],
+            "console": [
+                8118
+            ]
+        },
+        "id": 34,
+        "license": "MIT",
+        "nodeType": "SourceUnit",
+        "nodes": [
+            {
+                "id": 1,
+                "literals": [
+                    "solidity",
+                    "^",
+                    "0.8",
+                    ".24"
+                ],
+                "nodeType": "PragmaDirective",
+                "src": "32:24:0"
+            },
+            {
+                "absolutePath": "e:/a1/hardhat-v2-project/node_modules/hardhat/console.sol",
+                "file": "e:/a1/hardhat-v2-project/node_modules/hardhat/console.sol",
+                "id": 2,
+                "nameLocation": "-1:-1:-1",
+                "nodeType": "ImportDirective",
+                "scope": 34,
+                "sourceUnit": 8119,
+                "src": "58:67:0",
+                "symbolAliases": [],
+                "unitAlias": ""
+            },
+            {
+                "abstract": false,
+                "baseContracts": [],
+                "canonicalName": "HelloWeb3",
+                "contractDependencies": [],
+                "contractKind": "contract",
+                "fullyImplemented": true,
+                "id": 33,
+                "internalFunctionIDs": {
+                    "49": 1
+                },
+                "linearizedBaseContracts": [
+                    33
+                ],
+                "name": "HelloWeb3",
+                "nameLocation": "136:9:0",
+                "nodeType": "ContractDefinition",
+                "nodes": [
+                    {
+                        "body": {
+                            "id": 11,
+                            "nodeType": "Block",
+                            "src": "166:43:0",
+                            "statements": [
+                                {
+                                    "expression": {
+                                        "arguments": [
+                                            {
+                                                "hexValue": "68656c6c6f20776569626f",
+                                                "id": 8,
+                                                "isConstant": false,
+                                                "isLValue": false,
+                                                "isPure": true,
+                                                "kind": "string",
+                                                "lValueRequested": false,
+                                                "nodeType": "Literal",
+                                                "src": "188:13:0",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_stringliteral_91b9862d536abe848c22dfab782cc0ace497854b477bde7f138337dbb72c1673",
+                                                    "typeString": "literal_string \"hello weibo\""
+                                                },
+                                                "value": "hello weibo"
+                                            }
+                                        ],
+                                        "expression": {
+                                            "argumentTypes": [
+                                                {
+                                                    "typeIdentifier": "t_stringliteral_91b9862d536abe848c22dfab782cc0ace497854b477bde7f138337dbb72c1673",
+                                                    "typeString": "literal_string \"hello weibo\""
+                                                }
+                                            ],
+                                            "expression": {
+                                                "id": 5,
+                                                "name": "console",
+                                                "nodeType": "Identifier",
+                                                "overloadedDeclarations": [],
+                                                "referencedDeclaration": 8118,
+                                                "src": "176:7:0",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_type$_t_contract$_console_$8118_$",
+                                                    "typeString": "type(library console)"
+                                                }
+                                            },
+                                            "id": 7,
+                                            "isConstant": false,
+                                            "isLValue": false,
+                                            "isPure": false,
+                                            "lValueRequested": false,
+                                            "memberLocation": "184:3:0",
+                                            "memberName": "log",
+                                            "nodeType": "MemberAccess",
+                                            "referencedDeclaration": 649,
+                                            "src": "176:11:0",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_function_internal_pure$_t_string_memory_ptr_$returns$__$",
+                                                "typeString": "function (string memory) pure"
+                                            }
+                                        },
+                                        "id": 9,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "kind": "functionCall",
+                                        "lValueRequested": false,
+                                        "nameLocations": [],
+                                        "names": [],
+                                        "nodeType": "FunctionCall",
+                                        "src": "176:26:0",
+                                        "tryCall": false,
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_tuple$__$",
+                                            "typeString": "tuple()"
+                                        }
+                                    },
+                                    "id": 10,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "176:26:0"
+                                }
+                            ]
+                        },
+                        "id": 12,
+                        "implemented": true,
+                        "kind": "constructor",
+                        "modifiers": [],
+                        "name": "",
+                        "nameLocation": "-1:-1:-1",
+                        "nodeType": "FunctionDefinition",
+                        "parameters": {
+                            "id": 3,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "163:2:0"
+                        },
+                        "returnParameters": {
+                            "id": 4,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "166:0:0"
+                        },
+                        "scope": 33,
+                        "src": "152:57:0",
+                        "stateMutability": "nonpayable",
+                        "virtual": false,
+                        "visibility": "public"
+                    },
+                    {
+                        "body": {
+                            "id": 21,
+                            "nodeType": "Block",
+                            "src": "251:56:0",
+                            "statements": [
+                                {
+                                    "expression": {
+                                        "arguments": [
+                                            {
+                                                "hexValue": "68656c6c6f20776562332066726f6d2066756e6374696f6e",
+                                                "id": 18,
+                                                "isConstant": false,
+                                                "isLValue": false,
+                                                "isPure": true,
+                                                "kind": "string",
+                                                "lValueRequested": false,
+                                                "nodeType": "Literal",
+                                                "src": "273:26:0",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_stringliteral_f5421645a9b26452dd9cd650713f0c9b25ba54494fb2983a7b7bc10c95aa919f",
+                                                    "typeString": "literal_string \"hello web3 from function\""
+                                                },
+                                                "value": "hello web3 from function"
+                                            }
+                                        ],
+                                        "expression": {
+                                            "argumentTypes": [
+                                                {
+                                                    "typeIdentifier": "t_stringliteral_f5421645a9b26452dd9cd650713f0c9b25ba54494fb2983a7b7bc10c95aa919f",
+                                                    "typeString": "literal_string \"hello web3 from function\""
+                                                }
+                                            ],
+                                            "expression": {
+                                                "id": 15,
+                                                "name": "console",
+                                                "nodeType": "Identifier",
+                                                "overloadedDeclarations": [],
+                                                "referencedDeclaration": 8118,
+                                                "src": "261:7:0",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_type$_t_contract$_console_$8118_$",
+                                                    "typeString": "type(library console)"
+                                                }
+                                            },
+                                            "id": 17,
+                                            "isConstant": false,
+                                            "isLValue": false,
+                                            "isPure": false,
+                                            "lValueRequested": false,
+                                            "memberLocation": "269:3:0",
+                                            "memberName": "log",
+                                            "nodeType": "MemberAccess",
+                                            "referencedDeclaration": 649,
+                                            "src": "261:11:0",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_function_internal_pure$_t_string_memory_ptr_$returns$__$",
+                                                "typeString": "function (string memory) pure"
+                                            }
+                                        },
+                                        "id": 19,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "kind": "functionCall",
+                                        "lValueRequested": false,
+                                        "nameLocations": [],
+                                        "names": [],
+                                        "nodeType": "FunctionCall",
+                                        "src": "261:39:0",
+                                        "tryCall": false,
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_tuple$__$",
+                                            "typeString": "tuple()"
+                                        }
+                                    },
+                                    "id": 20,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "261:39:0"
+                                }
+                            ]
+                        },
+                        "functionSelector": "ef5fb05b",
+                        "id": 22,
+                        "implemented": true,
+                        "kind": "function",
+                        "modifiers": [],
+                        "name": "sayHello",
+                        "nameLocation": "228:8:0",
+                        "nodeType": "FunctionDefinition",
+                        "parameters": {
+                            "id": 13,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "236:2:0"
+                        },
+                        "returnParameters": {
+                            "id": 14,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "251:0:0"
+                        },
+                        "scope": 33,
+                        "src": "219:88:0",
+                        "stateMutability": "pure",
+                        "virtual": false,
+                        "visibility": "public"
+                    },
+                    {
+                        "body": {
+                            "id": 31,
+                            "nodeType": "Block",
+                            "src": "356:54:0",
+                            "statements": [
+                                {
+                                    "expression": {
+                                        "arguments": [
+                                            {
+                                                "hexValue": "68656c6c6f20776569626f20696e206368696e657365",
+                                                "id": 28,
+                                                "isConstant": false,
+                                                "isLValue": false,
+                                                "isPure": true,
+                                                "kind": "string",
+                                                "lValueRequested": false,
+                                                "nodeType": "Literal",
+                                                "src": "378:24:0",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_stringliteral_9401d922cce1c256148084605d052a202db2acb748d1b4f517487249befb6a56",
+                                                    "typeString": "literal_string \"hello weibo in chinese\""
+                                                },
+                                                "value": "hello weibo in chinese"
+                                            }
+                                        ],
+                                        "expression": {
+                                            "argumentTypes": [
+                                                {
+                                                    "typeIdentifier": "t_stringliteral_9401d922cce1c256148084605d052a202db2acb748d1b4f517487249befb6a56",
+                                                    "typeString": "literal_string \"hello weibo in chinese\""
+                                                }
+                                            ],
+                                            "expression": {
+                                                "id": 25,
+                                                "name": "console",
+                                                "nodeType": "Identifier",
+                                                "overloadedDeclarations": [],
+                                                "referencedDeclaration": 8118,
+                                                "src": "366:7:0",
+                                                "typeDescriptions": {
+                                                    "typeIdentifier": "t_type$_t_contract$_console_$8118_$",
+                                                    "typeString": "type(library console)"
+                                                }
+                                            },
+                                            "id": 27,
+                                            "isConstant": false,
+                                            "isLValue": false,
+                                            "isPure": false,
+                                            "lValueRequested": false,
+                                            "memberLocation": "374:3:0",
+                                            "memberName": "log",
+                                            "nodeType": "MemberAccess",
+                                            "referencedDeclaration": 649,
+                                            "src": "366:11:0",
+                                            "typeDescriptions": {
+                                                "typeIdentifier": "t_function_internal_pure$_t_string_memory_ptr_$returns$__$",
+                                                "typeString": "function (string memory) pure"
+                                            }
+                                        },
+                                        "id": 29,
+                                        "isConstant": false,
+                                        "isLValue": false,
+                                        "isPure": false,
+                                        "kind": "functionCall",
+                                        "lValueRequested": false,
+                                        "nameLocations": [],
+                                        "names": [],
+                                        "nodeType": "FunctionCall",
+                                        "src": "366:37:0",
+                                        "tryCall": false,
+                                        "typeDescriptions": {
+                                            "typeIdentifier": "t_tuple$__$",
+                                            "typeString": "tuple()"
+                                        }
+                                    },
+                                    "id": 30,
+                                    "nodeType": "ExpressionStatement",
+                                    "src": "366:37:0"
+                                }
+                            ]
+                        },
+                        "functionSelector": "484ee603",
+                        "id": 32,
+                        "implemented": true,
+                        "kind": "function",
+                        "modifiers": [],
+                        "name": "sayHelloChinese",
+                        "nameLocation": "326:15:0",
+                        "nodeType": "FunctionDefinition",
+                        "parameters": {
+                            "id": 23,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "341:2:0"
+                        },
+                        "returnParameters": {
+                            "id": 24,
+                            "nodeType": "ParameterList",
+                            "parameters": [],
+                            "src": "356:0:0"
+                        },
+                        "scope": 33,
+                        "src": "317:93:0",
+                        "stateMutability": "view",
+                        "virtual": false,
+                        "visibility": "public"
+                    }
+                ],
+                "scope": 34,
+                "src": "127:285:0",
+                "usedErrors": [],
+                "usedEvents": []
+            }
+        ],
+        "src": "32:380:0"
+    },
+    "functionHashes": {
+        "sayHello()": "ef5fb05b",
+        "sayHelloChinese()": "484ee603"
+    },
+    "gasEstimates": {
+        "creation": {
+            "codeDepositCost": "82800",
+            "executionCost": "infinite",
+            "totalCost": "infinite"
+        },
+        "external": {
+            "sayHello()": "infinite",
+            "sayHelloChinese()": "infinite"
+        }
+    }
+}
